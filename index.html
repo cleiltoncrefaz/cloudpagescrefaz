@@ -2,368 +2,372 @@
 <html lang="pt-BR">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cloud Pages Crefaz</title>
-  <link rel="shortcut icon" href="assets/favicon-crefaz.ico" type="image/x-icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Pages Crefaz</title>
+    <link rel="shortcut icon" href="assets/favicon-crefaz.ico" type="image/x-icon">
 
-  <!-- Google Fonts: Google Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
-    rel="stylesheet">
-  <style>
-    :root {
-      --azul-crefaz: #163056;
-      --azul-escuro: #0d2041;
-      --laranja-crefaz: #ef6b22;
-      --laranja-escuro: #b14008;
-      --verde-assistencia-saude: #1ba789;
-      --bg-pagina: #0d2041;
-      --borda-card: #e2e8f0;
-    }
+    <!-- Google Fonts: Google Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --azul-crefaz: #163056;
+            --azul-escuro: #0d2041;
+            --laranja-crefaz: #ef6b22;
+            --laranja-escuro: #b14008;
+            --verde-assistencia-saude: #1ba789;
+            --bg-pagina: #0d2041;
+            --borda-card: #e2e8f0;
+        }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-    body {
-      font-family: Google Sans, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg-pagina);
-      color: var(--azul-crefaz);
-      line-height: 1.5;
-    }
+        body {
+            font-family: Google Sans, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-pagina);
+            color: var(--azul-crefaz);
+            line-height: 1.5;
+        }
 
-    /* Cabeçalho */
-    header {
-      background: var(--azul-escuro);
-      color: #ffffff;
-      padding: 40px 20px;
-      text-align: center;
-    }
+        /* Cabeçalho */
+        header {
+            background: var(--azul-escuro);
+            color: #ffffff;
+            padding: 40px 20px;
+            text-align: center;
+        }
 
-    header h1 {
-      font-size: 45px;
-      font-weight: 700;
-      padding-bottom: 32px;
-      letter-spacing: -0.5px;
-    }
+        header h1 {
+            font-size: 45px;
+            font-weight: 700;
+            padding-bottom: 32px;
+            letter-spacing: -0.5px;
+        }
 
-    header p {
-      font-size: 15px;
-      color: #cbd5e1;
-      max-width: 600px;
-      margin: 0 auto 24px;
-    }
+        header p {
+            font-size: 15px;
+            color: #cbd5e1;
+            max-width: 600px;
+            margin: 0 auto 24px;
+        }
 
-    /* Barra de Pesquisa */
-    .search-wrapper {
-      max-width: 480px;
-      margin: 0 auto;
-      position: relative;
-    }
+        /* Barra de Pesquisa */
+        .search-wrapper {
+            max-width: 480px;
+            margin: 0 auto;
+            position: relative;
+        }
 
-    .search-input {
-      width: 100%;
-      padding: 13px 18px;
-      border-radius: 50px;
-      border: 2px solid transparent;
-      font-size: 15px;
-      outline: none;
-      color: var(--azul-crefaz);
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
-      transition: border-color 0.2s ease;
-    }
+        .search-input {
+            width: 100%;
+            padding: 13px 18px;
+            border-radius: 50px;
+            border: 2px solid transparent;
+            font-size: 15px;
+            outline: none;
+            color: var(--azul-crefaz);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+            transition: border-color 0.2s ease;
+        }
 
-    .search-input:focus {
-      border-color: var(--laranja-crefaz);
-    }
+        .search-input:focus {
+            border-color: var(--laranja-crefaz);
+        }
 
-    /* Container & Grid */
-    .container {
-      max-width: 1200px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
+        /* Container & Grid */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
 
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
-      gap: 24px;
-    }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+            gap: 24px;
+        }
 
-    /* Card da CloudPage */
-    .card {
-      background: var(--azul-crefaz);
-      border-radius: 20px;
-      overflow: hidden;
-      border: 2px solid var(--azul-crefaz);
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-      display: flex;
-      flex-direction: column;
-      text-decoration: none;
-      color: inherit;
-    }
+        /* Card da CloudPage */
+        .card {
+            background: var(--azul-crefaz);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 2px solid var(--azul-crefaz);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+            display: flex;
+            flex-direction: column;
+            text-decoration: none;
+            color: inherit;
+        }
 
-    .card:hover {
-      transform: translateY(-6px);
-      border-color: var(--laranja-crefaz);
-    }
+        .card:hover {
+            transform: translateY(-6px);
+            border-color: var(--laranja-crefaz);
+        }
 
-    /* Área da Miniatura (Preview) */
-    .preview-box {
-      position: relative;
-      width: 100%;
-      height: 195px;
-      background: #e9eef5;
-      overflow: hidden;
-    }
+        /* Área da Miniatura (Preview) */
+        .preview-box {
+            position: relative;
+            width: 100%;
+            height: 195px;
+            background: #e9eef5;
+            overflow: hidden;
+        }
 
-    .preview-box img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: top center;
-      display: block;
-      transition: transform 0.4s ease;
-    }
+        .preview-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+            display: block;
+            transition: transform 0.4s ease;
+        }
 
-    .card:hover .preview-box img {
-      transform: scale(1.04);
-    }
+        .card:hover .preview-box img {
+            transform: scale(1.04);
+        }
 
-    /* Placeholder enquanto a imagem carrega */
-    .preview-loading {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 13px;
-      color: #64748b;
-      background: #eef2f6;
-      z-index: 0;
-    }
+        /* Placeholder enquanto a imagem carrega */
+        .preview-loading {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            color: #64748b;
+            background: #eef2f6;
+            z-index: 0;
+        }
 
-    .preview-box img {
-      position: relative;
-      z-index: 1;
-    }
+        .preview-box img {
+            position: relative;
+            z-index: 1;
+        }
 
-    /* Conteúdo do Card */
-    .card-body {
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      flex-grow: 1;
-    }
+        /* Conteúdo do Card */
+        .card-body {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex-grow: 1;
+        }
 
-    .card-title {
-      font-size: 18px;
-      font-weight: 700;
-      color: #fff;
-      margin-bottom: 6px;
-    }
+        .card-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 6px;
+        }
 
-    .card-url {
-      font-size: 14px;
-      color: #8699b5;
-      word-break: break-all;
-      margin-bottom: 14px;
-    }
+        .card-url {
+            font-size: 14px;
+            color: #8699b5;
+            word-break: break-all;
+            margin-bottom: 14px;
+        }
 
-    .card-footer {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 12px;
-      padding-top: 12px;
-      font-weight: 600;
-      color: var(--laranja-crefaz);
-    }
+        .card-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 12px;
+            padding-top: 12px;
+            font-weight: 600;
+            color: var(--laranja-crefaz);
+        }
 
-    .card:hover .card-footer span {
-      text-decoration: underline;
-    }
+        .card:hover .card-footer span {
+            text-decoration: underline;
+        }
 
-    .empty-state {
-      display: none;
-      text-align: center;
-      padding: 50px 20px;
-      color: #64748b;
-      font-size: 16px;
-    }
+        .empty-state {
+            display: none;
+            text-align: center;
+            padding: 50px 20px;
+            color: #64748b;
+            font-size: 16px;
+        }
 
-    @media (max-width: 600px) {
-      header h1 {
-        font-size: 23px;
-      }
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 23px;
+            }
 
-      .grid {
-        grid-template-columns: 1fr;
-      }
-    }
-  </style>
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-  <header>
-    <h1>Cloud Pages Crefaz</h1>
-    <!-- <p>Visualize a prévia e acesse rapidamente todas as landing pages e formulários publicados.</p> -->
-    <div class="search-wrapper">
-      <input type="text" id="searchInput" class="search-input" placeholder="Buscar página pelo nome...">
-    </div>
-  </header>
+    <header>
+        <h1>Cloud Pages Crefaz</h1>
+        <!-- <p>Visualize a prévia e acesse rapidamente todas as landing pages e formulários publicados.</p> -->
+        <div class="search-wrapper">
+            <input type="text" id="searchInput" class="search-input" placeholder="Buscar página pelo nome...">
+        </div>
+    </header>
 
-  <main class="container">
-    <div id="pagesGrid" class="grid"></div>
-    <div id="emptyState" class="empty-state">Nenhuma página encontrada com esse termo.</div>
-  </main>
+    <main class="container">
+        <div id="pagesGrid" class="grid"></div>
+        <div id="emptyState" class="empty-state">Nenhuma página encontrada com esse termo.</div>
+    </main>
 
-  <script>
-    // Lista completa das suas páginas[cite: 1]
-    const cloudPages = [
+    <script>
+        // Lista completa das suas páginas[cite: 1]
+        const cloudPages = [
+            {
+                titulo: "Auto de Natal 2026",
+                url: "https://cleiltoncrefaz.github.io/auto-de-natal-2026"
+            },
+            {
+                titulo: "Canal Aberto - Site",
+                url: "https://cleiltoncrefaz.github.io/formulario-canal-aberto"
+            },
 
-      {
-        titulo: "Canal Aberto - Site",
-        url: "https://cleiltoncrefaz.github.io/formulario-canal-aberto"
-      },
-         {
-        titulo: "Correspondentes Bancários Crefaz",
-        url: "https://cleiltoncrefaz.github.io/correspondentes-bancarios-crefaz/"
-      },
-      {
-        titulo: "Festival pé vermelho",
-        url: "https://cleiltoncrefaz.github.io/festival-pe-vermelho-sorteio"
-      },
-      {
-        titulo: "CFZ Promotora Site",
-        url: "https://cleiltoncrefaz.github.io/cfz-promotora"
-      },
-      {
-        titulo: "Inauguração CFZ - Feira de Santana",
-        url: "https://cleiltoncrefaz.github.io/cfz-feira-de-santana"
-      },
-      {
-        titulo: "Vagas para trabalhar Lojas CFZ",
-        url: "https://cleiltoncrefaz.github.io/vagas-para-trabalhar-lojas"
-      },
+            {
+                titulo: "Correspondentes Bancários Crefaz",
+                url: "https://cleiltoncrefaz.github.io/correspondentes-bancarios-crefaz/"
+            },
+            {
+                titulo: "Festival pé vermelho",
+                url: "https://cleiltoncrefaz.github.io/festival-pe-vermelho-sorteio"
+            },
+            {
+                titulo: "CFZ Promotora Site",
+                url: "https://cleiltoncrefaz.github.io/cfz-promotora"
+            },
+            {
+                titulo: "Inauguração CFZ - Feira de Santana",
+                url: "https://cleiltoncrefaz.github.io/cfz-feira-de-santana"
+            },
+            {
+                titulo: "Vagas para trabalhar Lojas CFZ",
+                url: "https://cleiltoncrefaz.github.io/vagas-para-trabalhar-lojas"
+            },
 
-      {
-        titulo: "Crefaz Mais Benefícios",
-        url: "https://cleiltoncrefaz.github.io/crefaz-mais-beneficios/"
-      },
-      {
-        titulo: "Live Crefaz Mais",
-        url: "https://cleiltoncrefaz.github.io/live-crefaz-mais/"
-      },
-      {
-        titulo: "Eficaz",
-        url: "https://cleiltoncrefaz.github.io/cp-eficaz"
-      },
-      {
-        titulo: "Crefaz + Sintrascoop + Avaliza",
-        url: "https://cleiltoncrefaz.github.io/cloudpagescrefaz/cp-sintrascoop+crefaz+corban"
-      },
-      {
-        titulo: "Expoingá 2026 - Sorteio iPhone 17",
-        url: "https://cleiltoncrefaz.github.io/expoinga-2026-iphone17"
-      },
-      {
-        titulo: "Expoingá 2026 - Mesa Arena Churrasco",
-        url: "https://cleiltoncrefaz.github.io/expoinga-2026-mesa-arena-churrasco"
-      },
+            {
+                titulo: "Crefaz Mais Benefícios",
+                url: "https://cleiltoncrefaz.github.io/crefaz-mais-beneficios/"
+            },
+            {
+                titulo: "Live Crefaz Mais",
+                url: "https://cleiltoncrefaz.github.io/live-crefaz-mais/"
+            },
+            {
+                titulo: "Eficaz",
+                url: "https://cleiltoncrefaz.github.io/cp-eficaz"
+            },
+            {
+                titulo: "Crefaz + Sintrascoop + Avaliza",
+                url: "https://cleiltoncrefaz.github.io/cloudpagescrefaz/cp-sintrascoop+crefaz+corban"
+            },
+            {
+                titulo: "Expoingá 2026 - Sorteio iPhone 17",
+                url: "https://cleiltoncrefaz.github.io/expoinga-2026-iphone17"
+            },
+            {
+                titulo: "Expoingá 2026 - Mesa Arena Churrasco",
+                url: "https://cleiltoncrefaz.github.io/expoinga-2026-mesa-arena-churrasco"
+            },
 
-      {
-        titulo: "Corban 360º 2026",
-        url: "https://cleiltoncrefaz.github.io/cloudpagescrefaz/cp-corban-360-2026"
-      },
-      {
-        titulo: "Paixão de Cristo + Crefaz",
-        url: "https://cleiltoncrefaz.github.io/cloudpagescrefaz/paixao-de-cristo-e-crefaz"
-      },
-      {
-        titulo: "CP Veículo - Bitrix",
-        url: "https://cleiltoncrefaz.github.io/cp-veiculo-bitrix"
-      },
-      {
-        titulo: "CP Veículo - IPVA",
-        url: "https://cleiltoncrefaz.github.io/cp-veiculo-IPVA"
-      },
-      {
-        titulo: "CP Veículo - Simular",
-        url: "https://cleiltoncrefaz.github.io/cp-veiculo-simular"
-      },
-      {
-        titulo: "Educação Financeira",
-        url: "https://cleiltoncrefaz.github.io/educacao-financeira"
-      },
-      {
-        titulo: "Crédito do Trabalhador - Lojas",
-        url: "https://cleiltoncrefaz.github.io/credito-do-trabalhador-lojas"
-      },
-      {
-        titulo: "Secoomed + Crefaz - Crédito do Trabalhador",
-        url: "https://cleiltoncrefaz.github.io/credito-do-trabalhador-secoomed"
-      },
-      {
-        titulo: "Sintrascoop + Crefaz - Crédito do Trabalhador",
-        url: "https://cleiltoncrefaz.github.io/credito-do-trabalhador-sintrascoop"
-      },
-      {
-        titulo: "Sintrascoop + Crefaz - Crédito do Trabalhador",
-        url: "https://cleiltoncrefaz.github.io/credito-do-trabalhador-sorteio-tv-43"
-      },
-      {
-        titulo: "Energia Televendas A",
-        url: "https://cleiltoncrefaz.github.io/cloudpagescrefaz/CP_Energia_TelevendasA"
-      },
-      {
-        titulo: "Energia Televendas B",
-        url: "https://cleiltoncrefaz.github.io/cloudpagescrefaz/CP_Energia_TelevendasB"
-      }
-      
-    ];
+            {
+                titulo: "Corban 360º 2026",
+                url: "https://cleiltoncrefaz.github.io/cloudpagescrefaz/cp-corban-360-2026"
+            },
+            {
+                titulo: "Paixão de Cristo + Crefaz",
+                url: "https://cleiltoncrefaz.github.io/cloudpagescrefaz/paixao-de-cristo-e-crefaz"
+            },
+            {
+                titulo: "CP Veículo - Bitrix",
+                url: "https://cleiltoncrefaz.github.io/cp-veiculo-bitrix"
+            },
+            {
+                titulo: "CP Veículo - IPVA",
+                url: "https://cleiltoncrefaz.github.io/cp-veiculo-IPVA"
+            },
+            {
+                titulo: "CP Veículo - Simular",
+                url: "https://cleiltoncrefaz.github.io/cp-veiculo-simular"
+            },
+            {
+                titulo: "Educação Financeira",
+                url: "https://cleiltoncrefaz.github.io/educacao-financeira"
+            },
+            {
+                titulo: "Crédito do Trabalhador - Lojas",
+                url: "https://cleiltoncrefaz.github.io/credito-do-trabalhador-lojas"
+            },
+            {
+                titulo: "Secoomed + Crefaz - Crédito do Trabalhador",
+                url: "https://cleiltoncrefaz.github.io/credito-do-trabalhador-secoomed"
+            },
+            {
+                titulo: "Sintrascoop + Crefaz - Crédito do Trabalhador",
+                url: "https://cleiltoncrefaz.github.io/credito-do-trabalhador-sintrascoop"
+            },
+            {
+                titulo: "Sintrascoop + Crefaz - Crédito do Trabalhador",
+                url: "https://cleiltoncrefaz.github.io/credito-do-trabalhador-sorteio-tv-43"
+            },
+            {
+                titulo: "Energia Televendas A",
+                url: "https://cleiltoncrefaz.github.io/cloudpagescrefaz/CP_Energia_TelevendasA"
+            },
+            {
+                titulo: "Energia Televendas B",
+                url: "https://cleiltoncrefaz.github.io/cloudpagescrefaz/CP_Energia_TelevendasB"
+            }
 
-    const grid = document.getElementById('pagesGrid');
-    const searchInput = document.getElementById('searchInput');
-    const emptyState = document.getElementById('emptyState');
+        ];
 
-    // Gera a URL da miniatura automaticamente sem precisar subir imagens
-    function getPreviewUrl(pageUrl) {
-      return `https://s0.wp.com/mshots/v1/${encodeURIComponent(pageUrl)}?w=800&h=500`;
-    }
+        const grid = document.getElementById('pagesGrid');
+        const searchInput = document.getElementById('searchInput');
+        const emptyState = document.getElementById('emptyState');
 
-    function renderCards(filter = '') {
-      const term = filter.toLowerCase().trim();
-      const filtered = cloudPages.filter(p =>
-        p.titulo.toLowerCase().includes(term) || p.url.toLowerCase().includes(term)
-      );
+        // Gera a URL da miniatura automaticamente sem precisar subir imagens
+        function getPreviewUrl(pageUrl) {
+            return `https://s0.wp.com/mshots/v1/${encodeURIComponent(pageUrl)}?w=800&h=500`;
+        }
 
-      grid.innerHTML = '';
+        function renderCards(filter = '') {
+            const term = filter.toLowerCase().trim();
+            const filtered = cloudPages.filter(p =>
+                p.titulo.toLowerCase().includes(term) || p.url.toLowerCase().includes(term)
+            );
 
-      if (filtered.length === 0) {
-        emptyState.style.display = 'block';
-        return;
-      }
+            grid.innerHTML = '';
 
-      emptyState.style.display = 'none';
+            if (filtered.length === 0) {
+                emptyState.style.display = 'block';
+                return;
+            }
 
-      filtered.forEach(page => {
-        const card = document.createElement('a');
-        card.className = 'card';
-        card.href = page.url;
-        card.target = '_blank';
-        card.rel = 'noopener noreferrer';
+            emptyState.style.display = 'none';
 
-        const shortUrl = page.url.replace('https://cleiltoncrefaz.github.io/', '');
+            filtered.forEach(page => {
+                const card = document.createElement('a');
+                card.className = 'card';
+                card.href = page.url;
+                card.target = '_blank';
+                card.rel = 'noopener noreferrer';
 
-        card.innerHTML = `
+                const shortUrl = page.url.replace('https://cleiltoncrefaz.github.io/', '');
+
+                card.innerHTML = `
           <div class="preview-box">
             <div class="preview-loading">Gerando prévia...</div>
             <img
@@ -388,13 +392,13 @@
           </div>
         `;
 
-        grid.appendChild(card);
-      });
-    }
+                grid.appendChild(card);
+            });
+        }
 
-    searchInput.addEventListener('input', (e) => renderCards(e.target.value));
-    renderCards();
-  </script>
+        searchInput.addEventListener('input', (e) => renderCards(e.target.value));
+        renderCards();
+    </script>
 
 </body>
 
